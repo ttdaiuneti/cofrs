@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Cross-fold reduct selection stability (5-fold CV, seed 42). Jacc.: mean pairwise Jaccard similarity of selected attribute sets across folds (1 = identical reduct every fold); Exact: fraction of folds sharing the same reduct; Int./$|R|$: size of the fold-wise intersection divided by mean reduct size. \textbf{Bold}: best Jacc.\ per dataset.}
+\label{tab:reduct_stability}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Dataset & Tol-RS & \fRIC & Zhou-RS & FRFS & COFRS \\
+\midrule
+Hepatitis & \textbf{0.75} & 0.63 & 0.73 & 0.69 & 0.40 \\
+Horse\_Colic & 0.70 & 0.63 & \textbf{0.84} & 0.79 & 0.46 \\
+Cleveland & 0.50 & 0.73 & 0.72 & \textbf{1.00} & 0.71 \\
+Pima & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & 0.65 \\
+Credit & 0.63 & 0.91 & \textbf{0.94} & 0.91 & 0.73 \\
+Automobile & 0.60 & 0.59 & 0.63 & \textbf{0.64} & 0.50 \\
+Mammographic & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & 0.30 \\
+Cylinder\_Bands & \textbf{0.63} & 0.61 & 0.47 & 0.38 & 0.46 \\
+Congressional & 0.82 & 0.82 & 0.95 & 0.49 & \textbf{1.00} \\
+Heart\_Hungarian & \textbf{0.92} & 0.86 & 0.90 & 0.92 & 0.63 \\
+Hypothyroid & 0.52 & \textbf{0.98} & 0.94 & 0.89 & 0.52 \\
+\tabaggseparator
+\tabaggrow & 0.73 & 0.80 & 0.83 & 0.79 & 0.58 \\
+\bottomrule
+\end{tabular}
+\end{table}
