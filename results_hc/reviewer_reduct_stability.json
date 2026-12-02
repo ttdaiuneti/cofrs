@@ -1,0 +1,39 @@
+{
+  "Horse_Colic": {
+    "Tol-RS": {
+      "jaccard": 0.6697552447552448,
+      "exact_match": 0.2,
+      "intersection_size": 5,
+      "mean_reduct_size": 9.4,
+      "intersection_fraction": 0.5319148936170213
+    },
+    "FR-IC": {
+      "jaccard": 0.7140231092436975,
+      "exact_match": 0.4,
+      "intersection_size": 9,
+      "mean_reduct_size": 13.6,
+      "intersection_fraction": 0.6617647058823529
+    },
+    "Zhou-RS": {
+      "jaccard": 0.8502450980392158,
+      "exact_match": 0.2,
+      "intersection_size": 13,
+      "mean_reduct_size": 16.0,
+      "intersection_fraction": 0.8125
+    },
+    "FRFS": {
+      "jaccard": 0.7722338935574229,
+      "exact_match": 0.4,
+      "intersection_size": 10,
+      "mean_reduct_size": 14.0,
+      "intersection_fraction": 0.7142857142857143
+    },
+    "COFRS": {
+      "jaccard": 0.5713492063492064,
+      "exact_match": 0.2,
+      "intersection_size": 3,
+      "mean_reduct_size": 6.0,
+      "intersection_fraction": 0.5
+    }
+  }
+}

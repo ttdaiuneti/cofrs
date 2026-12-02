@@ -12,8 +12,8 @@ code/tables/tables_authoritative/ and prints a full reconciliation summary.
 import json, os, numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RES  = os.path.join(HERE, "..", "results")
-OUT  = os.path.join(HERE, "..", "tables", "tables_authoritative")
+RES  = os.environ.get("COFRS_RESULTS", os.path.join(HERE, "..", "results"))
+OUT  = os.environ.get("COFRS_TABLES", os.path.join(HERE, "..", "tables", "tables_authoritative"))
 os.makedirs(OUT, exist_ok=True)
 
 DS = ["Hepatitis","Horse_Colic","Cleveland","Pima","Credit","Automobile",

@@ -1,0 +1,19 @@
+main (results_horse_colic.json)                                          leaves=  158  mismatches=0
+e2 COFRS-min                                                             leaves=   21  mismatches=0
+e3 ablation                                                              leaves=   31  mismatches=0
+e4 delta                                                                 leaves=   36  mismatches=0
+e1b Zhou-RS                                                              leaves=  266  mismatches=0
+e1c Zhou sens                                                            leaves=  140  mismatches=0
+m6 FRFS_JS                                                               leaves=    4  mismatches=0
+m6b NETR                                                                 leaves=  871  mismatches=0
+baseline_sensitivity                                                     leaves=   42  mismatches=0
+m1b (cofrs, k, Tol-RS/FR-IC/FRFS trunc per fold)                         leaves=   70  mismatches=0
+m1b random control (depends on PYTHONHASHSEED)                           leaves=   15  mismatches=15
+      /r[0]/accuracy 0.5888888888888889 vs 0.5894444444444443
+      /r[0]/f1 0.39826133041539463 vs 0.4151139600296495
+      /r[0]/gmean 0.14188292483331783 vs 0.2296858499466233
+      /r[1]/accuracy 0.5966666666666668 vs 0.5972222222222222
+      /r[1]/f1 0.4125818953091158 vs 0.403715372494288
+      /r[1]/gmean 0.180816655825612 vs 0.12834830170700282
+stability (Tol-RS, FR-IC, FRFS, COFRS; Zhou-RS entry is rebuilt from e1b) leaves=   20  mismatches=0
+TOTAL mismatches: 15

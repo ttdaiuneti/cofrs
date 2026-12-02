@@ -248,9 +248,7 @@ def greedy_reduct_JFRS(
 ) -> Tuple[List[int], float]:
     """Greedy backward elimination for the COFRS soft dependency degree.
 
-    Referee-corrected acceptance rule (item M2; restored 2026-08-22 after being
-    reverted to a pre-correction variant during an unrelated directory cleanup —
-    see memory/project_cofrs_scr_nan_bug.md). A candidate removal of attribute
+    Acceptance rule. A candidate removal of attribute
     ``a`` yielding subset ``B2`` with soft dependency ``g2`` is accepted iff
 
         g2 >= gamma_ref - epsilon      (tolerance criterion, Def. 12(i))

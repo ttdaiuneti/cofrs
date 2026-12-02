@@ -1,0 +1,409 @@
+{
+  "Hepatitis": {
+    "Tol-RS": {
+      "jaccard": 0.75,
+      "exact_match": 0.6,
+      "intersection_size": 3,
+      "mean_reduct_size": 4.6,
+      "intersection_fraction": 0.6521739130434783
+    },
+    "FR-IC": {
+      "jaccard": 0.6337296037296036,
+      "exact_match": 0.2,
+      "intersection_size": 4,
+      "mean_reduct_size": 9.2,
+      "intersection_fraction": 0.4347826086956522
+    },
+    "Zhou-RS": {
+      "jaccard": 0.6898155929038282,
+      "exact_match": 0.2,
+      "intersection_size": 8,
+      "mean_reduct_size": 13.8,
+      "intersection_fraction": 0.5797101449275363
+    },
+    "FRFS": {
+      "jaccard": 0.6904761904761905,
+      "exact_match": 0.2,
+      "intersection_size": 7,
+      "mean_reduct_size": 12.4,
+      "intersection_fraction": 0.564516129032258
+    },
+    "COFRS": {
+      "jaccard": 0.39797619047619043,
+      "exact_match": 0.2,
+      "intersection_size": 0,
+      "mean_reduct_size": 4.8,
+      "intersection_fraction": 0.0
+    }
+  },
+  "Horse_Colic": {
+    "Tol-RS": {
+      "jaccard": 0.6697552447552448,
+      "exact_match": 0.2,
+      "intersection_size": 5,
+      "mean_reduct_size": 9.4,
+      "intersection_fraction": 0.5319148936170213
+    },
+    "FR-IC": {
+      "jaccard": 0.7140231092436975,
+      "exact_match": 0.4,
+      "intersection_size": 9,
+      "mean_reduct_size": 13.6,
+      "intersection_fraction": 0.6617647058823529
+    },
+    "Zhou-RS": {
+      "jaccard": 0.7993515651874785,
+      "exact_match": 0.2,
+      "intersection_size": 12,
+      "mean_reduct_size": 16.8,
+      "intersection_fraction": 0.7142857142857143
+    },
+    "FRFS": {
+      "jaccard": 0.7722338935574229,
+      "exact_match": 0.4,
+      "intersection_size": 10,
+      "mean_reduct_size": 14.0,
+      "intersection_fraction": 0.7142857142857143
+    },
+    "COFRS": {
+      "jaccard": 0.5713492063492064,
+      "exact_match": 0.2,
+      "intersection_size": 3,
+      "mean_reduct_size": 6.0,
+      "intersection_fraction": 0.5
+    }
+  },
+  "Cleveland": {
+    "Tol-RS": {
+      "jaccard": 0.5038095238095238,
+      "exact_match": 0.2,
+      "intersection_size": 1,
+      "mean_reduct_size": 4.4,
+      "intersection_fraction": 0.22727272727272727
+    },
+    "FR-IC": {
+      "jaccard": 0.7345454545454546,
+      "exact_match": 0.2,
+      "intersection_size": 4,
+      "mean_reduct_size": 9.0,
+      "intersection_fraction": 0.4444444444444444
+    },
+    "Zhou-RS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 13,
+      "mean_reduct_size": 13.0,
+      "intersection_fraction": 1.0
+    },
+    "FRFS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 13,
+      "mean_reduct_size": 13.0,
+      "intersection_fraction": 1.0
+    },
+    "COFRS": {
+      "jaccard": 0.7050000000000001,
+      "exact_match": 0.6,
+      "intersection_size": 2,
+      "mean_reduct_size": 3.4,
+      "intersection_fraction": 0.5882352941176471
+    }
+  },
+  "Pima": {
+    "Tol-RS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 3,
+      "mean_reduct_size": 3.0,
+      "intersection_fraction": 1.0
+    },
+    "FR-IC": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 8,
+      "mean_reduct_size": 8.0,
+      "intersection_fraction": 1.0
+    },
+    "Zhou-RS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 8,
+      "mean_reduct_size": 8.0,
+      "intersection_fraction": 1.0
+    },
+    "FRFS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 8,
+      "mean_reduct_size": 8.0,
+      "intersection_fraction": 1.0
+    },
+    "COFRS": {
+      "jaccard": 0.65,
+      "exact_match": 0.6,
+      "intersection_size": 2,
+      "mean_reduct_size": 3.0,
+      "intersection_fraction": 0.6666666666666666
+    }
+  },
+  "Credit": {
+    "Tol-RS": {
+      "jaccard": 0.6321428571428571,
+      "exact_match": 0.4,
+      "intersection_size": 2,
+      "mean_reduct_size": 5.4,
+      "intersection_fraction": 0.37037037037037035
+    },
+    "FR-IC": {
+      "jaccard": 0.9131868131868132,
+      "exact_match": 0.4,
+      "intersection_size": 12,
+      "mean_reduct_size": 13.2,
+      "intersection_fraction": 0.9090909090909092
+    },
+    "Zhou-RS": {
+      "jaccard": 0.8294871794871795,
+      "exact_match": 0.4,
+      "intersection_size": 8,
+      "mean_reduct_size": 11.8,
+      "intersection_fraction": 0.6779661016949152
+    },
+    "FRFS": {
+      "jaccard": 0.9142857142857143,
+      "exact_match": 0.4,
+      "intersection_size": 12,
+      "mean_reduct_size": 13.2,
+      "intersection_fraction": 0.9090909090909092
+    },
+    "COFRS": {
+      "jaccard": 0.7333333333333333,
+      "exact_match": 0.8,
+      "intersection_size": 1,
+      "mean_reduct_size": 2.6,
+      "intersection_fraction": 0.3846153846153846
+    }
+  },
+  "Automobile": {
+    "Tol-RS": {
+      "jaccard": 0.5999999999999999,
+      "exact_match": 0.6,
+      "intersection_size": 1,
+      "mean_reduct_size": 2.0,
+      "intersection_fraction": 0.5
+    },
+    "FR-IC": {
+      "jaccard": 0.5857142857142857,
+      "exact_match": 0.2,
+      "intersection_size": 3,
+      "mean_reduct_size": 6.0,
+      "intersection_fraction": 0.5
+    },
+    "Zhou-RS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 23,
+      "mean_reduct_size": 23.0,
+      "intersection_fraction": 1.0
+    },
+    "FRFS": {
+      "jaccard": 0.6372222222222221,
+      "exact_match": 0.2,
+      "intersection_size": 4,
+      "mean_reduct_size": 7.0,
+      "intersection_fraction": 0.5714285714285714
+    },
+    "COFRS": {
+      "jaccard": 0.5,
+      "exact_match": 0.2,
+      "intersection_size": 1,
+      "mean_reduct_size": 4.8,
+      "intersection_fraction": 0.20833333333333334
+    }
+  },
+  "Mammographic": {
+    "Tol-RS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 5,
+      "mean_reduct_size": 5.0,
+      "intersection_fraction": 1.0
+    },
+    "FR-IC": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 5,
+      "mean_reduct_size": 5.0,
+      "intersection_fraction": 1.0
+    },
+    "Zhou-RS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 5,
+      "mean_reduct_size": 5.0,
+      "intersection_fraction": 1.0
+    },
+    "FRFS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 5,
+      "mean_reduct_size": 5.0,
+      "intersection_fraction": 1.0
+    },
+    "COFRS": {
+      "jaccard": 0.3,
+      "exact_match": 0.2,
+      "intersection_size": 0,
+      "mean_reduct_size": 1.6,
+      "intersection_fraction": 0.0
+    }
+  },
+  "Cylinder_Bands": {
+    "Tol-RS": {
+      "jaccard": 0.6286111111111111,
+      "exact_match": 0.4,
+      "intersection_size": 3,
+      "mean_reduct_size": 7.2,
+      "intersection_fraction": 0.41666666666666663
+    },
+    "FR-IC": {
+      "jaccard": 0.6142264598146951,
+      "exact_match": 0.2,
+      "intersection_size": 6,
+      "mean_reduct_size": 12.6,
+      "intersection_fraction": 0.4761904761904762
+    },
+    "Zhou-RS": {
+      "jaccard": 0.9481781376518219,
+      "exact_match": 0.6,
+      "intersection_size": 35,
+      "mean_reduct_size": 37.0,
+      "intersection_fraction": 0.9459459459459459
+    },
+    "FRFS": {
+      "jaccard": 0.38053987075726203,
+      "exact_match": 0.2,
+      "intersection_size": 0,
+      "mean_reduct_size": 9.0,
+      "intersection_fraction": 0.0
+    },
+    "COFRS": {
+      "jaccard": 0.46439560439560446,
+      "exact_match": 0.2,
+      "intersection_size": 4,
+      "mean_reduct_size": 8.8,
+      "intersection_fraction": 0.45454545454545453
+    }
+  },
+  "Congressional": {
+    "Tol-RS": {
+      "jaccard": 0.8197552447552449,
+      "exact_match": 0.2,
+      "intersection_size": 8,
+      "mean_reduct_size": 11.0,
+      "intersection_fraction": 0.7272727272727273
+    },
+    "FR-IC": {
+      "jaccard": 0.8197552447552449,
+      "exact_match": 0.2,
+      "intersection_size": 8,
+      "mean_reduct_size": 11.0,
+      "intersection_fraction": 0.7272727272727273
+    },
+    "Zhou-RS": {
+      "jaccard": 0.7216783216783218,
+      "exact_match": 0.2,
+      "intersection_size": 5,
+      "mean_reduct_size": 10.4,
+      "intersection_fraction": 0.4807692307692307
+    },
+    "FRFS": {
+      "jaccard": 0.4916666666666667,
+      "exact_match": 0.4,
+      "intersection_size": 2,
+      "mean_reduct_size": 4.6,
+      "intersection_fraction": 0.4347826086956522
+    },
+    "COFRS": {
+      "jaccard": 1.0,
+      "exact_match": 1.0,
+      "intersection_size": 1,
+      "mean_reduct_size": 1.0,
+      "intersection_fraction": 1.0
+    }
+  },
+  "Heart_Hungarian": {
+    "Tol-RS": {
+      "jaccard": 0.9199999999999999,
+      "exact_match": 0.8,
+      "intersection_size": 4,
+      "mean_reduct_size": 4.8,
+      "intersection_fraction": 0.8333333333333334
+    },
+    "FR-IC": {
+      "jaccard": 0.8600000000000001,
+      "exact_match": 0.4,
+      "intersection_size": 7,
+      "mean_reduct_size": 9.2,
+      "intersection_fraction": 0.7608695652173914
+    },
+    "Zhou-RS": {
+      "jaccard": 0.7416666666666667,
+      "exact_match": 0.4,
+      "intersection_size": 7,
+      "mean_reduct_size": 9.2,
+      "intersection_fraction": 0.7608695652173914
+    },
+    "FRFS": {
+      "jaccard": 0.9166666666666666,
+      "exact_match": 0.4,
+      "intersection_size": 10,
+      "mean_reduct_size": 11.4,
+      "intersection_fraction": 0.8771929824561403
+    },
+    "COFRS": {
+      "jaccard": 0.6333333333333333,
+      "exact_match": 0.4,
+      "intersection_size": 2,
+      "mean_reduct_size": 3.6,
+      "intersection_fraction": 0.5555555555555556
+    }
+  },
+  "Hypothyroid": {
+    "Tol-RS": {
+      "jaccard": 0.5156746031746031,
+      "exact_match": 0.4,
+      "intersection_size": 2,
+      "mean_reduct_size": 5.6,
+      "intersection_fraction": 0.35714285714285715
+    },
+    "FR-IC": {
+      "jaccard": 0.980952380952381,
+      "exact_match": 0.8,
+      "intersection_size": 20,
+      "mean_reduct_size": 20.8,
+      "intersection_fraction": 0.9615384615384615
+    },
+    "Zhou-RS": {
+      "jaccard": 0.9348333333333333,
+      "exact_match": 0.6,
+      "intersection_size": 22,
+      "mean_reduct_size": 23.2,
+      "intersection_fraction": 0.9482758620689655
+    },
+    "FRFS": {
+      "jaccard": 0.8919117647058823,
+      "exact_match": 0.6,
+      "intersection_size": 13,
+      "mean_reduct_size": 15.2,
+      "intersection_fraction": 0.8552631578947368
+    },
+    "COFRS": {
+      "jaccard": 0.5219047619047619,
+      "exact_match": 0.2,
+      "intersection_size": 2,
+      "mean_reduct_size": 4.2,
+      "intersection_fraction": 0.47619047619047616
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+ "Horse_Colic": {
+  "reduct_size": {
+   "mean": 16.8,
+   "std": 0.8366600265340756
+  },
+  "runtime_seconds": {
+   "mean": 0.003422091599999888,
+   "std": 0.0014415048514563773
+  },
+  "classifiers": {
+   "knn": {
+    "accuracy": {
+     "mean": 0.5854802259887005,
+     "std": 0.0442501298185205
+    },
+    "f1": {
+     "mean": 0.367771388259675,
+     "std": 0.039185029655523534
+    },
+    "gmean": {
+     "mean": 6.588742259306619e-05,
+     "std": 6.816621525454633e-06
+    }
+   },
+   "svm": {
+    "accuracy": {
+     "mean": 0.6390960451977401,
+     "std": 0.06983191403335584
+    },
+    "f1": {
+     "mean": 0.41007602775606883,
+     "std": 0.06581236993580586
+    },
+    "gmean": {
+     "mean": 7.240510556817553e-05,
+     "std": 1.0208780006377618e-05
+    }
+   },
+   "nb": {
+    "accuracy": {
+     "mean": 0.5423728813559322,
+     "std": 0.22901861844453117
+    },
+    "f1": {
+     "mean": 0.4704330117151986,
+     "std": 0.21142159746173528
+    },
+    "gmean": {
+     "mean": 0.41371610085741145,
+     "std": 0.2510097252635262
+    }
+   }
+  },
+  "folds": [
+   {
+    "fold": 0,
+    "size": 16,
+    "reduct": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr6",
+     "Attr8",
+     "Attr9",
+     "Attr10",
+     "Attr11",
+     "Attr13",
+     "Attr14",
+     "Attr15",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "core": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr6",
+     "Attr10",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "preserves_consistent_part": false,
+    "knn": {
+     "accuracy": 0.6,
+     "f1": 0.3905590717299578,
+     "gmean": 7.130215735712049e-05
+    },
+    "svm": {
+     "accuracy": 0.6833333333333333,
+     "f1": 0.4602150537634409,
+     "gmean": 8.011887090291976e-05
+    },
+    "nb": {
+     "accuracy": 0.15,
+     "f1": 0.11666666666666665,
+     "gmean": 3.81571414184444e-05
+    }
+   },
+   {
+    "fold": 1,
+    "size": 16,
+    "reduct": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr7",
+     "Attr8",
+     "Attr9",
+     "Attr10",
+     "Attr11",
+     "Attr12",
+     "Attr13",
+     "Attr15",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "core": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr9",
+     "Attr10",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "preserves_consistent_part": true,
+    "knn": {
+     "accuracy": 0.6,
+     "f1": 0.3700865616574429,
+     "gmean": 6.456092412496482e-05
+    },
+    "svm": {
+     "accuracy": 0.55,
+     "f1": 0.3248857498961363,
+     "gmean": 5.861541379998057e-05
+    },
+    "nb": {
+     "accuracy": 0.65,
+     "f1": 0.5173202614379085,
+     "gmean": 0.41316510055849476
+    }
+   },
+   {
+    "fold": 2,
+    "size": 18,
+    "reduct": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr7",
+     "Attr9",
+     "Attr10",
+     "Attr11",
+     "Attr12",
+     "Attr13",
+     "Attr14",
+     "Attr15",
+     "Attr17",
+     "Attr18",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "core": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr9",
+     "Attr10",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "preserves_consistent_part": true,
+    "knn": {
+     "accuracy": 0.55,
+     "f1": 0.3336206896551724,
+     "gmean": 5.989005930476843e-05
+    },
+    "svm": {
+     "accuracy": 0.6,
+     "f1": 0.3694885361552028,
+     "gmean": 6.596486016134013e-05
+    },
+    "nb": {
+     "accuracy": 0.5333333333333333,
+     "f1": 0.46718593060056474,
+     "gmean": 0.434985293463207
+    }
+   },
+   {
+    "fold": 3,
+    "size": 17,
+    "reduct": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr7",
+     "Attr8",
+     "Attr9",
+     "Attr10",
+     "Attr11",
+     "Attr12",
+     "Attr13",
+     "Attr14",
+     "Attr15",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "core": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr9",
+     "Attr14",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "preserves_consistent_part": false,
+    "knn": {
+     "accuracy": 0.5333333333333333,
+     "f1": 0.3253377446925834,
+     "gmean": 5.919360011617338e-05
+    },
+    "svm": {
+     "accuracy": 0.6333333333333333,
+     "f1": 0.4088709677419355,
+     "gmean": 7.379415962843693e-05
+    },
+    "nb": {
+     "accuracy": 0.6666666666666666,
+     "f1": 0.5845836310232596,
+     "gmean": 0.5699919822255656
+    }
+   },
+   {
+    "fold": 4,
+    "size": 17,
+    "reduct": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr6",
+     "Attr8",
+     "Attr9",
+     "Attr11",
+     "Attr12",
+     "Attr13",
+     "Attr14",
+     "Attr15",
+     "Attr17",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "core": [
+     "Attr1",
+     "Attr2",
+     "Attr4",
+     "Attr5",
+     "Attr6",
+     "Attr9",
+     "Attr19",
+     "Attr20",
+     "Attr21",
+     "Attr28"
+    ],
+    "preserves_consistent_part": true,
+    "knn": {
+     "accuracy": 0.6440677966101694,
+     "f1": 0.4192528735632184,
+     "gmean": 7.449037206230378e-05
+    },
+    "svm": {
+     "accuracy": 0.7288135593220338,
+     "f1": 0.4869198312236287,
+     "gmean": 8.353222334820027e-05
+    },
+    "nb": {
+     "accuracy": 0.711864406779661,
+     "f1": 0.6664085688475933,
+     "gmean": 0.6503999708983716
+    }
+   }
+  ]
+ }
+}

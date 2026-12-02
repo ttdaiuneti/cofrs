@@ -1,0 +1,34 @@
+Horse_Colic X.shape = (299, 22) | columns: ['Attr1', 'Attr2', 'Attr4', 'Attr5', 'Attr6', 'Attr7', 'Attr8', 'Attr9', 'Attr10', 'Attr11', 'Attr12', 'Attr13', 'Attr14', 'Attr15', 'Attr16', 'Attr17', 'Attr18', 'Attr19', 'Attr20', 'Attr21', 'Attr22', 'Attr28']
+Horse_Colic X.shape = (299, 22) | columns: ['Attr1', 'Attr2', 'Attr4', 'Attr5', 'Attr6', 'Attr7', 'Attr8', 'Attr9', 'Attr10', 'Attr11', 'Attr12', 'Attr13', 'Attr14', 'Attr15', 'Attr16', 'Attr17', 'Attr18', 'Attr19', 'Attr20', 'Attr21', 'Attr22', 'Attr28']
+(a) COFRS fold 3 re-run: delta*=0.30 (stored 0.30), |R|=7, knn acc=0.550000 (stored 0.550000) -> IDENTICAL
+    Tol-RS fold 3: reduct ['Attr1', 'Attr2', 'Attr5', 'Attr6', 'Attr9', 'Attr13', 'Attr17', 'Attr19', 'Attr20', 'Attr28'] knn acc=0.616667 gmean=0.368403 -> IDENTICAL
+    horse_colic_perfold.json vs stock summaries: 67/67 agree
+(b) per-dataset entries of the 10 other datasets: 112 checks, 0 differ (byte-level json.dumps / file bytes)
+    files whose bytes differ from v2: ['m1b_size_matched.json', 'm6_baselines.json', 'rank_results.json', 'results_final_11datasets.json', 'results_horse_colic.json', 'reviewer_e1_zhou.json', 'reviewer_e2_frfs.json', 'reviewer_e2_frfs_runtime.json', 'reviewer_e3_ablation.json', 'reviewer_e4_delta.json', 'reviewer_reduct_stability.json']
+
+(c) before (27 attributes, results_v2) -> after (22 attributes, results_v3), Horse_Colic
+method               |R|             kNN acc         kNN G-mean      SVM acc         SVM G-mean     
+Tol-RS               1.600->9.400    0.636->0.599    0.406->0.276    0.575->0.639    0.000->0.000   
+Tol-RS_tau           15.800->13.600  0.652->0.572    0.226->0.277    0.659->0.615    0.000->0.000   
+Zhou-RS              25.200->16.800  0.612->0.585    0.067->0.000    0.636->0.639    0.000->0.000   
+COFRS-min (e2)       18.200->14      0.626->0.626    0.213->0.293    0.646->0.659    0.000->0.071   
+COFRS (delta*)       7->6            0.606->0.619    0.304->0.213    0.629->0.649    0.057->0.000   
+Full                 27->22          0.609->0.595    0.067->0.000    0.622->0.629    0.000->0.000   
+FRFS (Jensen-Shen)   5.400->4.800    0.619->0.602    0.226->0.291    -               -              
+NETR                 18.800->4.800   0.615->0.629    0.067->0.187    -               -              
+
+COFRS delta*: old per fold [0.15, 0.25, 0.3, 0.15, 0.3] (chosen 0.15) | new per fold [0.15, 0.25, 0.3, 0.3, 0.25] (chosen 0.25)
+COFRS new per-fold |R| [4, 6, 7, 7, 6] ; floor ceil(delta*|A|) with |A|=22: [4, 6, 7, 7, 6] ; folds at the floor: 5/5
+COFRS old per-fold |R| [5, 7, 9, 5, 9] ; floor with |A|=27: [5, 7, 9, 5, 9] ; folds at the floor: 5/5
+COFRS fixed delta=0.20: old |R|=6.0 knn acc 0.609 gmean 0.137 -> new |R|=5.0 acc 0.639 gmean 0.154
+
+size-matched (kNN, mean over folds): old k_mean=7.0 new k_mean=6.0
+  cofrs    acc 0.606->0.619  F1 0.445->0.443  G-mean 0.304->0.213
+  random   acc 0.606->0.596  F1 0.415->0.402  G-mean 0.176->0.128
+  Tol-RS   acc 0.602->0.609  F1 0.416->0.463  G-mean 0.193->0.286
+  FR-IC    acc 0.589->0.585  F1 0.436->0.407  G-mean 0.225->0.213
+  Zhou-RS  acc 0.642->0.639  F1 0.455->0.446  G-mean 0.214->0.217
+  FRFS     acc 0.609->0.609  F1 0.447->0.452  G-mean 0.308->0.293
+  per-fold k: old [5, 7, 9, 5, 9] new [4, 6, 7, 7, 6]
+
+(floor = ceil(delta*|A|): with R = sum of per-attribute similarities / |A| and similarities <= 1, a subset smaller than this has empty granules, gamma = 0, so the tau guard stops there)

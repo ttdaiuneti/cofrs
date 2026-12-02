@@ -1,6 +1,5 @@
 """
-M6 (referee point M6): add two *genuine* baselines that the current comparison
-lacks, and report them honestly alongside COFRS.
+Two further baselines, reported alongside COFRS.
 
   1. Jensen-Shen FRFS (fuzzy-rough QuickReduct): the CLASSIC fuzzy positive-region
      dependency, gamma_B = |POS_B(D)| / |U|, with the standard min T-norm aggregation

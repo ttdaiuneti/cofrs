@@ -1,4 +1,4 @@
-"""M1b — Size-matched controls (referee Major point M1).
+"""Size-matched controls.
 
 For every dataset and every outer fold we know k = |B*_COFRS| (the size of the
 COFRS reduct at the per-fold tuned delta*).  We then build two size-matched

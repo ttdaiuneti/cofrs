@@ -1,0 +1,24 @@
+offsets reproducing stored fold-0 random accuracy: [74, 125, 153, 158, 180, 186, 220, 336, 377, 409, 478, 504, 539, 564, 565, 679, 758, 796, 826, 834, 920, 991]
+offset 74 reproduces all 5 folds x 3 metrics: False
+offset 125 reproduces all 5 folds x 3 metrics: False
+offset 153 reproduces all 5 folds x 3 metrics: False
+offset 158 reproduces all 5 folds x 3 metrics: False
+offset 180 reproduces all 5 folds x 3 metrics: False
+offset 186 reproduces all 5 folds x 3 metrics: False
+offset 220 reproduces all 5 folds x 3 metrics: False
+offset 336 reproduces all 5 folds x 3 metrics: False
+offset 377 reproduces all 5 folds x 3 metrics: False
+offset 409 reproduces all 5 folds x 3 metrics: False
+offset 478 reproduces all 5 folds x 3 metrics: False
+offset 504 reproduces all 5 folds x 3 metrics: False
+offset 539 reproduces all 5 folds x 3 metrics: False
+offset 564 reproduces all 5 folds x 3 metrics: True
+offset 565 reproduces all 5 folds x 3 metrics: False
+offset 679 reproduces all 5 folds x 3 metrics: False
+offset 758 reproduces all 5 folds x 3 metrics: False
+offset 796 reproduces all 5 folds x 3 metrics: False
+offset 826 reproduces all 5 folds x 3 metrics: False
+offset 834 reproduces all 5 folds x 3 metrics: False
+offset 920 reproduces all 5 folds x 3 metrics: False
+offset 991 reproduces all 5 folds x 3 metrics: False
+offset 564 -> PYTHONHASHSEED 935

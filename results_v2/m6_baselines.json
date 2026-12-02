@@ -1,0 +1,167 @@
+{
+ "Hepatitis": {
+  "FRFS_JS": {
+   "size": 12.4,
+   "acc": 0.8451612903225806,
+   "gmean": 0.6612822368750706,
+   "f1": 0.5527272727272727
+  },
+  "NETR": {
+   "size": 12.2,
+   "acc": 0.7870967741935483,
+   "gmean": 0.6027482699577694,
+   "f1": 0.4657575757575757,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Horse_Colic": {
+  "FRFS_JS": {
+   "size": 5.4,
+   "acc": 0.6187005649717514,
+   "gmean": 0.22607171302671833,
+   "f1": 0.4512015395688843
+  },
+  "NETR": {
+   "size": 18.8,
+   "acc": 0.6154237288135593,
+   "gmean": 0.06745545290140217,
+   "f1": 0.4090029568839514,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Cleveland": {
+  "FRFS_JS": {
+   "size": 13.0,
+   "acc": 0.8184699453551912,
+   "gmean": 0.8140810416702614,
+   "f1": 0.8354800746326493
+  },
+  "NETR": {
+   "size": 12.6,
+   "acc": 0.8217486338797814,
+   "gmean": 0.8169715194524795,
+   "f1": 0.8389041308222895,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Pima": {
+  "FRFS_JS": {
+   "size": 8.0,
+   "acc": 0.7330362448009506,
+   "gmean": 0.6934096217301476,
+   "f1": 0.7970564376826033
+  },
+  "NETR": {
+   "size": 5.2,
+   "acc": 0.7160512689924454,
+   "gmean": 0.6527065965296319,
+   "f1": 0.7899326761525082,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Credit": {
+  "FRFS_JS": {
+   "size": 14.0,
+   "acc": 0.8144927536231883,
+   "gmean": 0.8108663189503142,
+   "f1": 0.8337369693379199
+  },
+  "NETR": {
+   "size": 14.6,
+   "acc": 0.8043478260869567,
+   "gmean": 0.8003202047388296,
+   "f1": 0.8248688397866782,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Automobile": {
+  "FRFS_JS": {
+   "size": 9.8,
+   "acc": 0.8359756097560975,
+   "gmean": 0.8352893750474932,
+   "f1": 0.8354593801577114
+  },
+  "NETR": {
+   "size": 16.4,
+   "acc": 0.8457317073170731,
+   "gmean": 0.8420258510117702,
+   "f1": 0.8531657882776932,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Mammographic": {
+  "FRFS_JS": {
+   "size": 5.0,
+   "acc": 0.781471286701209,
+   "gmean": 0.7788489583436491,
+   "f1": 0.7957181552381953
+  },
+  "NETR": {
+   "size": 4.6,
+   "acc": 0.7793933506044904,
+   "gmean": 0.7774637879235278,
+   "f1": 0.7927144692671715,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Cylinder_Bands": {
+  "FRFS_JS": {
+   "size": 7.8,
+   "acc": 0.6396364254162419,
+   "gmean": 0.611528561125356,
+   "f1": 0.7018623925516059
+  },
+  "NETR": {
+   "size": 21.8,
+   "acc": 0.6506455997281685,
+   "gmean": 0.6191024857912194,
+   "f1": 0.7135860907695083,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Congressional": {
+  "FRFS_JS": {
+   "size": 8.0,
+   "acc": 0.9379310344827585,
+   "gmean": 0.9341053602482734,
+   "f1": 0.920139180856282
+  },
+  "NETR": {
+   "size": 12.8,
+   "acc": 0.9356321839080459,
+   "gmean": 0.9357944220440924,
+   "f1": 0.9192102914690526,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Heart_Hungarian": {
+  "FRFS_JS": {
+   "size": 1.8,
+   "acc": 0.6597895967270603,
+   "gmean": 0.13489145468669247,
+   "f1": 0.7863211651695103
+  },
+  "NETR": {
+   "size": 12.6,
+   "acc": 0.8197545295149036,
+   "gmean": 0.7820588986155304,
+   "f1": 0.8638672016080706,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ },
+ "Hypothyroid": {
+  "FRFS_JS": {
+   "size": 2.8,
+   "acc": 0.8154613354130422,
+   "gmean": 0.6856380953552665,
+   "f1": 0.842448320448022
+  },
+  "NETR": {
+   "size": 20.4,
+   "acc": 0.9750224968504411,
+   "gmean": 0.7119504584429728,
+   "f1": 0.9870403246788836,
+   "source": "results_new/m6b_netr_wu.json (tuned delta)"
+  }
+ }
+}

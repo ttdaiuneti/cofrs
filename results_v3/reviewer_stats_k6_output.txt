@@ -1,0 +1,88 @@
+Horse_Colic X.shape = (299, 22) | columns: ['Attr1', 'Attr2', 'Attr4', 'Attr5', 'Attr6', 'Attr7', 'Attr8', 'Attr9', 'Attr10', 'Attr11', 'Attr12', 'Attr13', 'Attr14', 'Attr15', 'Attr16', 'Attr17', 'Attr18', 'Attr19', 'Attr20', 'Attr21', 'Attr22', 'Attr28']
+================================================================
+AVERAGE RANKS (1 = best)  —  six methods
+================================================================
+
+knn accuracy:
+  Tol-RS  : 3.864
+  FR-IC   : 3.682
+  Zhou-RS : 3.727
+  FRFS    : 2.909
+  COFRS   : 3.364
+  Full    : 3.455
+
+knn f1:
+  Tol-RS  : 4.045
+  FR-IC   : 3.136
+  Zhou-RS : 4.091
+  FRFS    : 3.000
+  COFRS   : 3.182
+  Full    : 3.545
+
+knn gmean:
+  Tol-RS  : 4.136
+  FR-IC   : 3.136
+  Zhou-RS : 3.727
+  FRFS    : 2.727
+  COFRS   : 4.000
+  Full    : 3.273
+
+svm accuracy:
+  Tol-RS  : 3.909
+  FR-IC   : 2.955
+  Zhou-RS : 3.136
+  FRFS    : 3.182
+  COFRS   : 4.773
+  Full    : 3.045
+
+svm f1:
+  Tol-RS  : 4.045
+  FR-IC   : 3.273
+  Zhou-RS : 2.909
+  FRFS    : 3.318
+  COFRS   : 4.636
+  Full    : 2.818
+
+svm gmean:
+  Tol-RS  : 4.227
+  FR-IC   : 2.909
+  Zhou-RS : 3.000
+  FRFS    : 3.136
+  COFRS   : 4.727
+  Full    : 3.000
+
+reduct |R|:
+  Tol-RS  : 2.045
+  FR-IC   : 3.636
+  Zhou-RS : 4.227
+  FRFS    : 3.773
+  COFRS   : 1.318
+
+runtime (s):
+  Tol-RS  : 2.364
+  FR-IC   : 2.636
+  Zhou-RS : 1.000
+  FRFS    : 4.273
+  COFRS   : 4.727
+
+================================================================
+FRIEDMAN TESTS
+================================================================
+  knn accuracy  (k=6): chi2=  2.088  p=0.8368 ns
+  knn f1        (k=6): chi2=  3.983  p=0.5519 ns
+  knn gmean     (k=6): chi2=  5.233  p=0.3882 ns
+  svm accuracy  (k=6): chi2=  9.577  p=0.0882 ns
+  svm f1        (k=6): chi2=  9.262  p=0.0991 ns
+  svm gmean     (k=6): chi2= 11.231  p=0.0470 *
+  reduct_size   (k=5): chi2= 30.090  p=0.0000 ***
+  runtime       (k=5): chi2= 40.218  p=0.0000 ***
+
+================================================================
+WILCOXON signed-rank — reduct size, COFRS vs each baseline
+================================================================
+  COFRS vs Tol-RS  : raw p=0.1141  Holm-adj p=0.1141 ns
+  COFRS vs FR-IC   : raw p=0.0010  Holm-adj p=0.0039 *
+  COFRS vs Zhou-RS : raw p=0.0010  Holm-adj p=0.0039 *
+  COFRS vs FRFS    : raw p=0.0010  Holm-adj p=0.0039 *
+
+Saved rank_results.json (six methods)

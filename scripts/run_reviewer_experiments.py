@@ -1,4 +1,4 @@
-"""Reviewer-requested experiments.
+"""Additional experiments.
 
 E1  Additional recent baseline: Zhou (2023) neighborhood/BSM tolerance reduct,
     evaluated on all 11 datasets (KNN/SVM/NB), same 5-fold outer CV (seed 42).
@@ -156,9 +156,8 @@ def greedy_reduct(builder: Callable[[List[int]], np.ndarray], y: pd.Series,
                   tau: float = 0.05) -> Tuple[List[int], float]:
     """Backward elimination against the FIXED full-set reference gamma_A.
 
-    Referee-corrected rule (item M2; restored 2026-08-22 — matches Algorithm 3 /
-    greedy_reduct_JFRS in prototype_medical_compare.py, see
-    memory/project_cofrs_scr_nan_bug.md):
+    Acceptance rule (matches Algorithm 3 / greedy_reduct_JFRS in
+    prototype_medical_compare.py):
       - reference is the fixed gamma_soft(A), not the running best, so the
         cumulative dependency drop is bounded by a single epsilon;
       - best-improvement: remove the attribute whose deletion best preserves
