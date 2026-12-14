@@ -8,7 +8,8 @@ attributes |A|, and searches for a reduct by greedy backward elimination on a so
 
 | Directory | Content |
 |-----------|---------|
-| `results_v3/` | **The result set used by the paper.** `results_v2/` with every Horse_Colic entry replaced by the re-run on 22 attributes (see below); all aggregates (ranks, W/T/L, Friedman, size-matched Wilcoxon, stability) recomputed with the same conventions. `results_v3/aux_new/` holds the merged threshold-sensitivity, Zhou-RS and NETR files. |
+| `results_v4/` | **The result set used by the paper.** Produced by `v4/` (see `v4/README.md`): every scaling, imputation and encoding parameter is fitted on the training part of each outer and inner fold, categorical attributes are one-hot encoded for the classifiers, and the injected-missingness runs use 10 draws per rate. `results_v4/aux_new/` holds the threshold-sensitivity, Zhou-RS, NETR and fixed-delta stability files. |
+| `results_v3/` | Earlier result set: `results_v2/` with every Horse_Colic entry replaced by the re-run on 22 attributes (see below); all aggregates (ranks, W/T/L, Friedman, size-matched Wilcoxon, stability) recomputed with the same conventions. `results_v3/aux_new/` holds the merged threshold-sensitivity, Zhou-RS and NETR files. |
 | `results_v2/` | `results/` with Zhou-RS and NETR re-implemented as in their source papers (`scripts/build_results_v2.py`, inputs in `results_new/`). |
 | `results_hc/` | Raw output of the Horse_Colic re-run, including per-fold accuracy, F1, G-mean and reducts for every method (`horse_colic_perfold.json`) and the reproduction checks (`verify_*.txt`). |
 | `results/`, `results_new/` | Output of the original runs. |
@@ -59,16 +60,19 @@ random draws (`rerun_hc/find_hash_offset.py`).
 | `scripts/m1b_size_matched.py` | Size-matched control against random subsets and baseline rankings |
 | `scripts/baseline_sensitivity.py` | Threshold sensitivity of Tol-RS_tau and NETR |
 | `scripts/build_results_v2.py`, `rerun_hc/build_results_v3.py` | Builders of `results_v2/` and `results_v3/` |
+| `v4/` | Code that produces `results_v4/` (fold-wise preprocessing; see `v4/README.md`) |
 | `analysis/stats.py` | Ranks, Friedman, Nemenyi CD, exact Wilcoxon with Holm, effect sizes |
 
 ## Quick check from the shipped results
 
 ```bash
 pip install -r requirements.txt
-python3 analysis/stats.py results_v3
+python3 analysis/stats.py results_v4
 ```
 
 ## Re-running the experiments
+
+The paper's results come from `v4/run_v4.sh` (see `v4/README.md`). The commands below run the earlier pipeline in the repository root.
 
 The full pipeline takes several hours (Hypothyroid and the nested delta search dominate) and
 downloads the UCI data.

@@ -1,0 +1,87 @@
+================================================================
+AVERAGE RANKS (1 = best)  —  six methods
+================================================================
+
+knn accuracy:
+  Tol-RS  : 4.182
+  FR-IC   : 3.455
+  Zhou-RS : 2.955
+  FRFS    : 3.182
+  COFRS   : 3.909
+  Full    : 3.318
+
+knn f1:
+  Tol-RS  : 4.500
+  FR-IC   : 3.455
+  Zhou-RS : 2.955
+  FRFS    : 3.136
+  COFRS   : 3.818
+  Full    : 3.136
+
+knn gmean:
+  Tol-RS  : 4.591
+  FR-IC   : 3.091
+  Zhou-RS : 3.227
+  FRFS    : 3.318
+  COFRS   : 3.455
+  Full    : 3.318
+
+svm accuracy:
+  Tol-RS  : 4.045
+  FR-IC   : 3.909
+  Zhou-RS : 2.636
+  FRFS    : 3.591
+  COFRS   : 4.091
+  Full    : 2.727
+
+svm f1:
+  Tol-RS  : 4.409
+  FR-IC   : 3.545
+  Zhou-RS : 2.955
+  FRFS    : 3.318
+  COFRS   : 4.000
+  Full    : 2.773
+
+svm gmean:
+  Tol-RS  : 4.318
+  FR-IC   : 3.727
+  Zhou-RS : 2.500
+  FRFS    : 3.318
+  COFRS   : 4.455
+  Full    : 2.682
+
+reduct |R|:
+  Tol-RS  : 2.091
+  FR-IC   : 3.636
+  Zhou-RS : 4.227
+  FRFS    : 3.773
+  COFRS   : 1.273
+
+runtime (s):
+  Tol-RS  : 2.455
+  FR-IC   : 2.545
+  Zhou-RS : 1.000
+  FRFS    : 4.455
+  COFRS   : 4.545
+
+================================================================
+FRIEDMAN TESTS
+================================================================
+  knn accuracy  (k=6): chi2=  3.750  p=0.5859 ns
+  knn f1        (k=6): chi2=  5.824  p=0.3238 ns
+  knn gmean     (k=6): chi2=  5.246  p=0.3866 ns
+  svm accuracy  (k=6): chi2=  7.638  p=0.1773 ns
+  svm f1        (k=6): chi2=  6.700  p=0.2439 ns
+  svm gmean     (k=6): chi2= 11.529  p=0.0419 *
+  reduct_size   (k=5): chi2= 30.277  p=0.0000 ***
+  runtime       (k=5): chi2= 39.636  p=0.0000 ***
+
+================================================================
+WILCOXON signed-rank — reduct size, COFRS vs each baseline
+================================================================
+  COFRS vs Tol-RS  : raw p=0.1748  Holm-adj p=0.1748 ns
+  COFRS vs FR-IC   : raw p=0.0010  Holm-adj p=0.0039 *
+  COFRS vs Zhou-RS : raw p=0.0010  Holm-adj p=0.0039 *
+  COFRS vs FRFS    : raw p=0.0010  Holm-adj p=0.0039 *
+
+Saved rank_results.json (six methods)
